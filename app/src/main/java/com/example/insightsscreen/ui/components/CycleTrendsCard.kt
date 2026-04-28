@@ -51,16 +51,11 @@ fun CycleTrendsCard() {
         CycleData("Jun", 28, 0.22f, 0.50f)
     )
 
-    Column(modifier = Modifier.padding(16.dp)) {
+    Column(modifier = Modifier.padding(4.dp)) {
 
-        Text(
-            text = "Cycle Trends",
-            fontSize = 18.sp,
-            fontWeight = FontWeight.SemiBold,
-            color = TextDark
-        )
 
-        Spacer(modifier = Modifier.height(16.dp))
+
+
 
         Card(
             modifier = Modifier.fillMaxWidth(),
